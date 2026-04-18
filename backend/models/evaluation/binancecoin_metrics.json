@@ -1,0 +1,20 @@
+{
+  "coin_id": "binancecoin",
+  "symbol": "BNB",
+  "name": "BNB",
+  "evaluated_at": "2026-04-09T10:42:35.783551",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 567.995,
+    "RMSE": 23.8326,
+    "MAE": 19.0658,
+    "MAPE": 3.0518,
+    "R2_Score": -0.25345
+  },
+  "price_stats": {
+    "actual_mean": 625.94,
+    "actual_std": 21.29,
+    "predicted_mean": 635.83,
+    "predicted_std": 21.82
+  }
+}

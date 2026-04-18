@@ -1,0 +1,20 @@
+{
+  "coin_id": "cardano",
+  "symbol": "ADA",
+  "name": "Cardano",
+  "evaluated_at": "2026-04-09T10:42:39.274177",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 0.0002,
+    "RMSE": 0.0146,
+    "MAE": 0.0118,
+    "MAPE": 4.3882,
+    "R2_Score": -0.052304
+  },
+  "price_stats": {
+    "actual_mean": 0.27,
+    "actual_std": 0.01,
+    "predicted_mean": 0.26,
+    "predicted_std": 0.01
+  }
+}

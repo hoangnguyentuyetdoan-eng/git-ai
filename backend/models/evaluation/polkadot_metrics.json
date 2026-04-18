@@ -1,0 +1,20 @@
+{
+  "coin_id": "polkadot",
+  "symbol": "DOT",
+  "name": "Polkadot",
+  "evaluated_at": "2026-04-09T10:42:41.476386",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 0.0141,
+    "RMSE": 0.1187,
+    "MAE": 0.0865,
+    "MAPE": 5.98,
+    "R2_Score": 0.11239
+  },
+  "price_stats": {
+    "actual_mean": 1.4,
+    "actual_std": 0.13,
+    "predicted_mean": 1.38,
+    "predicted_std": 0.09
+  }
+}

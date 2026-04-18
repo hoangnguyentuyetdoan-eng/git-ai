@@ -1,0 +1,202 @@
+[
+  {
+    "coin_id": "bitcoin",
+    "symbol": "BTC",
+    "name": "Bitcoin",
+    "evaluated_at": "2026-04-09T10:42:33.450944",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 5927409.1061,
+      "RMSE": 2434.6271,
+      "MAE": 1930.6051,
+      "MAPE": 2.7861,
+      "R2_Score": -0.234211
+    },
+    "price_stats": {
+      "actual_mean": 68744.93,
+      "actual_std": 2191.48,
+      "predicted_mean": 68496.45,
+      "predicted_std": 1954.28
+    }
+  },
+  {
+    "coin_id": "ethereum",
+    "symbol": "ETH",
+    "name": "Ethereum",
+    "evaluated_at": "2026-04-09T10:42:34.681929",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 9859.6656,
+      "RMSE": 99.2958,
+      "MAE": 79.8382,
+      "MAPE": 3.9128,
+      "R2_Score": -0.036606
+    },
+    "price_stats": {
+      "actual_mean": 2052.44,
+      "actual_std": 97.53,
+      "predicted_mean": 2102.58,
+      "predicted_std": 75.39
+    }
+  },
+  {
+    "coin_id": "binancecoin",
+    "symbol": "BNB",
+    "name": "BNB",
+    "evaluated_at": "2026-04-09T10:42:35.783551",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 567.995,
+      "RMSE": 23.8326,
+      "MAE": 19.0658,
+      "MAPE": 3.0518,
+      "R2_Score": -0.25345
+    },
+    "price_stats": {
+      "actual_mean": 625.94,
+      "actual_std": 21.29,
+      "predicted_mean": 635.83,
+      "predicted_std": 21.82
+    }
+  },
+  {
+    "coin_id": "solana",
+    "symbol": "SOL",
+    "name": "Solana",
+    "evaluated_at": "2026-04-09T10:42:36.891254",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 42.1746,
+      "RMSE": 6.4942,
+      "MAE": 4.9985,
+      "MAPE": 5.9837,
+      "R2_Score": -1.640858
+    },
+    "price_stats": {
+      "actual_mean": 85.26,
+      "actual_std": 4.0,
+      "predicted_mean": 89.53,
+      "predicted_std": 3.61
+    }
+  },
+  {
+    "coin_id": "ripple",
+    "symbol": "XRP",
+    "name": "XRP",
+    "evaluated_at": "2026-04-09T10:42:38.146851",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 0.0069,
+      "RMSE": 0.0828,
+      "MAE": 0.0714,
+      "MAPE": 5.1717,
+      "R2_Score": -1.419226
+    },
+    "price_stats": {
+      "actual_mean": 1.39,
+      "actual_std": 0.05,
+      "predicted_mean": 1.45,
+      "predicted_std": 0.04
+    }
+  },
+  {
+    "coin_id": "cardano",
+    "symbol": "ADA",
+    "name": "Cardano",
+    "evaluated_at": "2026-04-09T10:42:39.274177",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 0.0002,
+      "RMSE": 0.0146,
+      "MAE": 0.0118,
+      "MAPE": 4.3882,
+      "R2_Score": -0.052304
+    },
+    "price_stats": {
+      "actual_mean": 0.27,
+      "actual_std": 0.01,
+      "predicted_mean": 0.26,
+      "predicted_std": 0.01
+    }
+  },
+  {
+    "coin_id": "avalanche-2",
+    "symbol": "AVAX",
+    "name": "Avalanche",
+    "evaluated_at": "2026-04-09T10:42:40.383599",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 0.189,
+      "RMSE": 0.4347,
+      "MAE": 0.3569,
+      "MAPE": 3.8806,
+      "R2_Score": -0.150246
+    },
+    "price_stats": {
+      "actual_mean": 9.19,
+      "actual_std": 0.41,
+      "predicted_mean": 9.21,
+      "predicted_std": 0.35
+    }
+  },
+  {
+    "coin_id": "polkadot",
+    "symbol": "DOT",
+    "name": "Polkadot",
+    "evaluated_at": "2026-04-09T10:42:41.476386",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 0.0141,
+      "RMSE": 0.1187,
+      "MAE": 0.0865,
+      "MAPE": 5.98,
+      "R2_Score": 0.11239
+    },
+    "price_stats": {
+      "actual_mean": 1.4,
+      "actual_std": 0.13,
+      "predicted_mean": 1.38,
+      "predicted_std": 0.09
+    }
+  },
+  {
+    "coin_id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "evaluated_at": "2026-04-09T10:42:42.608253",
+    "test_samples": 61,
+    "metrics": {
+      "MSE": 0.1792,
+      "RMSE": 0.4233,
+      "MAE": 0.3516,
+      "MAPE": 4.008,
+      "R2_Score": -0.627341
+    },
+    "price_stats": {
+      "actual_mean": 8.88,
+      "actual_std": 0.33,
+      "predicted_mean": 9.14,
+      "predicted_std": 0.21
+    }
+  },
+  {
+    "coin_id": "matic-network",
+    "symbol": "MATIC",
+    "name": "Polygon",
+    "evaluated_at": "2026-04-09T10:42:43.505243",
+    "test_samples": 27,
+    "metrics": {
+      "MSE": 0.0003,
+      "RMSE": 0.0179,
+      "MAE": 0.0153,
+      "MAPE": 7.1273,
+      "R2_Score": 0.198119
+    },
+    "price_stats": {
+      "actual_mean": 0.22,
+      "actual_std": 0.02,
+      "predicted_mean": 0.22,
+      "predicted_std": 0.01
+    }
+  }
+]

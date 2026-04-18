@@ -1,0 +1,17 @@
+{
+  "coin_id": "matic-network",
+  "symbol": "MATIC",
+  "name": "Polygon",
+  "processed_at": "2026-04-09T10:30:00.450716",
+  "raw_data_rows": 191,
+  "date_range": "2025-04-10 → 2025-10-18",
+  "price_range": "$0.17 - $0.29",
+  "sequence_length": 60,
+  "total_sequences": 131,
+  "train_samples": 104,
+  "test_samples": 27,
+  "train_ratio": 0.8,
+  "scaler_type": "MinMaxScaler",
+  "scaler_min": 0.1724677882197888,
+  "scaler_max": 0.2896406783405926
+}

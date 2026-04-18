@@ -1,0 +1,17 @@
+{
+  "coin_id": "avalanche-2",
+  "symbol": "AVAX",
+  "name": "Avalanche",
+  "processed_at": "2026-04-09T10:30:00.405302",
+  "raw_data_rows": 365,
+  "date_range": "2025-04-10 → 2026-04-09",
+  "price_range": "$8.29 - $35.28",
+  "sequence_length": 60,
+  "total_sequences": 305,
+  "train_samples": 244,
+  "test_samples": 61,
+  "train_ratio": 0.8,
+  "scaler_type": "MinMaxScaler",
+  "scaler_min": 8.287904752836626,
+  "scaler_max": 35.28107919290268
+}

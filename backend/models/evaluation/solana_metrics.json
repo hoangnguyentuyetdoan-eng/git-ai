@@ -1,0 +1,20 @@
+{
+  "coin_id": "solana",
+  "symbol": "SOL",
+  "name": "Solana",
+  "evaluated_at": "2026-04-09T10:42:36.891254",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 42.1746,
+    "RMSE": 6.4942,
+    "MAE": 4.9985,
+    "MAPE": 5.9837,
+    "R2_Score": -1.640858
+  },
+  "price_stats": {
+    "actual_mean": 85.26,
+    "actual_std": 4.0,
+    "predicted_mean": 89.53,
+    "predicted_std": 3.61
+  }
+}

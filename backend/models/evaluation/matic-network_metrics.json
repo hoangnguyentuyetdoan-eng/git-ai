@@ -1,0 +1,20 @@
+{
+  "coin_id": "matic-network",
+  "symbol": "MATIC",
+  "name": "Polygon",
+  "evaluated_at": "2026-04-09T10:42:43.505243",
+  "test_samples": 27,
+  "metrics": {
+    "MSE": 0.0003,
+    "RMSE": 0.0179,
+    "MAE": 0.0153,
+    "MAPE": 7.1273,
+    "R2_Score": 0.198119
+  },
+  "price_stats": {
+    "actual_mean": 0.22,
+    "actual_std": 0.02,
+    "predicted_mean": 0.22,
+    "predicted_std": 0.01
+  }
+}

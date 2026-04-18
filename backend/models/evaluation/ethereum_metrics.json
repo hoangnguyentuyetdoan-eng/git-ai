@@ -1,0 +1,20 @@
+{
+  "coin_id": "ethereum",
+  "symbol": "ETH",
+  "name": "Ethereum",
+  "evaluated_at": "2026-04-09T10:42:34.681929",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 9859.6656,
+    "RMSE": 99.2958,
+    "MAE": 79.8382,
+    "MAPE": 3.9128,
+    "R2_Score": -0.036606
+  },
+  "price_stats": {
+    "actual_mean": 2052.44,
+    "actual_std": 97.53,
+    "predicted_mean": 2102.58,
+    "predicted_std": 75.39
+  }
+}

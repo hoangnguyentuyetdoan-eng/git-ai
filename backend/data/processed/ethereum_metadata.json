@@ -1,0 +1,17 @@
+{
+  "coin_id": "ethereum",
+  "symbol": "ETH",
+  "name": "Ethereum",
+  "processed_at": "2026-04-09T10:30:00.331628",
+  "raw_data_rows": 365,
+  "date_range": "2025-04-10 → 2026-04-09",
+  "price_range": "$1523.93 - $4829.23",
+  "sequence_length": 60,
+  "total_sequences": 305,
+  "train_samples": 244,
+  "test_samples": 61,
+  "train_ratio": 0.8,
+  "scaler_type": "MinMaxScaler",
+  "scaler_min": 1523.928624242526,
+  "scaler_max": 4829.225541798332
+}

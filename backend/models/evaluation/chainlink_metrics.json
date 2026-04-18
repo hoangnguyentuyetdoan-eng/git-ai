@@ -1,0 +1,20 @@
+{
+  "coin_id": "chainlink",
+  "symbol": "LINK",
+  "name": "Chainlink",
+  "evaluated_at": "2026-04-09T10:42:42.608253",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 0.1792,
+    "RMSE": 0.4233,
+    "MAE": 0.3516,
+    "MAPE": 4.008,
+    "R2_Score": -0.627341
+  },
+  "price_stats": {
+    "actual_mean": 8.88,
+    "actual_std": 0.33,
+    "predicted_mean": 9.14,
+    "predicted_std": 0.21
+  }
+}

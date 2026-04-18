@@ -1,0 +1,20 @@
+{
+  "coin_id": "avalanche-2",
+  "symbol": "AVAX",
+  "name": "Avalanche",
+  "evaluated_at": "2026-04-09T10:42:40.383599",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 0.189,
+    "RMSE": 0.4347,
+    "MAE": 0.3569,
+    "MAPE": 3.8806,
+    "R2_Score": -0.150246
+  },
+  "price_stats": {
+    "actual_mean": 9.19,
+    "actual_std": 0.41,
+    "predicted_mean": 9.21,
+    "predicted_std": 0.35
+  }
+}

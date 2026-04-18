@@ -1,0 +1,20 @@
+{
+  "coin_id": "bitcoin",
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "evaluated_at": "2026-04-09T10:42:33.450944",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 5927409.1061,
+    "RMSE": 2434.6271,
+    "MAE": 1930.6051,
+    "MAPE": 2.7861,
+    "R2_Score": -0.234211
+  },
+  "price_stats": {
+    "actual_mean": 68744.93,
+    "actual_std": 2191.48,
+    "predicted_mean": 68496.45,
+    "predicted_std": 1954.28
+  }
+}

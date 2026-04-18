@@ -1,0 +1,20 @@
+{
+  "coin_id": "ripple",
+  "symbol": "XRP",
+  "name": "XRP",
+  "evaluated_at": "2026-04-09T10:42:38.146851",
+  "test_samples": 61,
+  "metrics": {
+    "MSE": 0.0069,
+    "RMSE": 0.0828,
+    "MAE": 0.0714,
+    "MAPE": 5.1717,
+    "R2_Score": -1.419226
+  },
+  "price_stats": {
+    "actual_mean": 1.39,
+    "actual_std": 0.05,
+    "predicted_mean": 1.45,
+    "predicted_std": 0.04
+  }
+}
